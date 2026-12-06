@@ -1,3 +1,4 @@
+#Rinylang
 # Advanced Language Learning Platform
 
 A modular, adaptive, multilingual language-learning platform designed to support personalized learning, contextual vocabulary, AI-assisted content, and reliable cross-device experiences.
